@@ -1,0 +1,106 @@
+
+/*reset de base*/
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*style globaux*/
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+    line-height: 1.6;
+    background-color: #fff;
+}
+
+/*en tete*/
+header{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #007bff; /* couler principale*/
+    color: #fff;
+ position: sticky;
+ top: 0;
+ z-index: 1000;
+}
+header .logo{
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #fff;
+}
+/* menu de navigation*/
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+nav ul li a{
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+nav ul li a:hover {
+color: #ffd700;
+}
+/*section hero acceuil*/
+.hero{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 100px 20px;
+
+/* ajouter ici votre image darrier plan*/
+background: linear-gradient (rgba(0,0,0,0,.4), rgba(0,0,0,0,4)),
+url('https: //via .placeholder .com/ 1920x600x;')
+no-repeat center/cover;
+text-align: center;
+color: #0b0413;
+}
+/*partie pour une image darrier plan separer optionel*/
+.section-background {
+    
+    background-image: url('image/une-faits-nourriture.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+}
+/*conteneur de produits en ligne*/
+.product-container {
+    display: flex;
+    flex-wrap: wrap;/*permet de passer a la ligne si besion*/
+    gap: 20xp; /* espace entre les produit*/
+    justify-content: center;/* centre les produits*/
+
+}
+/* style pour chaque produit*/
+.product-card{
+    flex: 1 1 200px;/* permet au cart de s'etendre ou de ce reduire*/
+    max-width: 250px;/* limite la largeur max de chaque card*/
+    background: #fff;
+    padding: 15px;
+border-radius: 8px;
+box-shadow: 0 4px 8px rgba(red, green, blue, alpha);
+text-align: center;
+}
+/*image des produits*/
+.product-card img{
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+.logo {
+    
+    
+}
